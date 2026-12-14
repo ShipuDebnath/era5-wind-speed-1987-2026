@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: Global 10 m wind speed in hourly ERA5, 1987-2026"
+authors:
+  - family-names: Debnath
+    given-names: Shipu
+    orcid: "https://orcid.org/0009-0006-8100-9331"
+    affiliation: "Department of Geographical Sciences, University of Maryland, College Park"
+license: MIT
+repository-code: "https://github.com/ShipuDebnath/era5-wind-speed-1987-2026"
+date-released: 2026-12-14
+keywords: [ERA5, wind speed, reanalysis, moored buoys, climate trends]
