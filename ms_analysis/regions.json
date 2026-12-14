@@ -1,0 +1,117 @@
+{
+ "Southern Ocean (45-65S)": [
+  [
+   -180,
+   180,
+   -65,
+   -45,
+   "ocean"
+  ]
+ ],
+ "Tropical Pacific trades (15S-15N, 180-90W)": [
+  [
+   -180,
+   -90,
+   -15,
+   15,
+   "ocean"
+  ]
+ ],
+ "N. Atlantic storm track (40-60N, 60W-0)": [
+  [
+   -60,
+   0,
+   40,
+   60,
+   "ocean"
+  ]
+ ],
+ "N. Pacific storm track (35-55N, 150E-150W)": [
+  [
+   150,
+   180,
+   35,
+   55,
+   "ocean"
+  ],
+  [
+   -180,
+   -150,
+   35,
+   55,
+   "ocean"
+  ]
+ ],
+ "Arctic Ocean (70-90N)": [
+  [
+   -180,
+   180,
+   70,
+   90,
+   "ocean"
+  ]
+ ],
+ "Indian monsoon / Arabian Sea (5-20N, 55-75E)": [
+  [
+   55,
+   75,
+   5,
+   20,
+   "ocean"
+  ]
+ ],
+ "North America land (25-50N, 125-65W)": [
+  [
+   -125,
+   -65,
+   25,
+   50,
+   "land"
+  ]
+ ],
+ "Europe land (35-70N, 10W-40E)": [
+  [
+   -10,
+   40,
+   35,
+   70,
+   "land"
+  ]
+ ],
+ "East Asia land (20-50N, 100-145E)": [
+  [
+   100,
+   145,
+   20,
+   50,
+   "land"
+  ]
+ ],
+ "South Asia land (5-30N, 65-95E)": [
+  [
+   65,
+   95,
+   5,
+   30,
+   "land"
+  ]
+ ],
+ "Australia land": [
+  [
+   110,
+   155,
+   -40,
+   -10,
+   "land"
+  ]
+ ],
+ "Sahel (10-20N, 15W-35E)": [
+  [
+   -15,
+   35,
+   10,
+   20,
+   "land"
+  ]
+ ]
+}
